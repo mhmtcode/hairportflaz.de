@@ -1,0 +1,821 @@
+﻿<!DOCTYPE html>
+<html lang="de-DE">
+<!-- Added by HTTrack -->
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<!-- /Added by HTTrack -->
+<head>
+    <partial name="Partials/HeaderSEOPartials" />
+    <partial name="Partials/HeaderCSSPartials" />
+    @*<script data-cfasync="false" data-pagespeed-no-defer>
+            var gtm4wp_datalayer_name = "dataLayer";
+            var dataLayer = dataLayer || [];
+        </script>*@
+
+    <style id="global-styles-inline-css" type="text/css">
+        body {
+            --wp--preset--color--black: #000000;
+            --wp--preset--color--cyan-bluish-gray: #abb8c3;
+            --wp--preset--color--white: #ffffff;
+            --wp--preset--color--pale-pink: #f78da7;
+            --wp--preset--color--vivid-red: #cf2e2e;
+            --wp--preset--color--luminous-vivid-orange: #ff6900;
+            --wp--preset--color--luminous-vivid-amber: #fcb900;
+            --wp--preset--color--light-green-cyan: #7bdcb5;
+            --wp--preset--color--vivid-green-cyan: #00d084;
+            --wp--preset--color--pale-cyan-blue: #8ed1fc;
+            --wp--preset--color--vivid-cyan-blue: #0693e3;
+            --wp--preset--color--vivid-purple: #9b51e0;
+            --wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg, rgba(6, 147, 227, 1) 0%, rgb(155, 81, 224) 100%);
+            --wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg, rgb(122, 220, 180) 0%, rgb(0, 208, 130) 100%);
+            --wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg, rgba(252, 185, 0, 1) 0%, rgba(255, 105, 0, 1) 100%);
+            --wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg, rgba(255, 105, 0, 1) 0%, rgb(207, 46, 46) 100%);
+            --wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg, rgb(238, 238, 238) 0%, rgb(169, 184, 195) 100%);
+            --wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg, rgb(74, 234, 220) 0%, rgb(151, 120, 209) 20%, rgb(207, 42, 186) 40%, rgb(238, 44, 130) 60%, rgb(251, 105, 98) 80%, rgb(254, 248, 76) 100%);
+            --wp--preset--gradient--blush-light-purple: linear-gradient(135deg, rgb(255, 206, 236) 0%, rgb(152, 150, 240) 100%);
+            --wp--preset--gradient--blush-bordeaux: linear-gradient(135deg, rgb(254, 205, 165) 0%, rgb(254, 45, 45) 50%, rgb(107, 0, 62) 100%);
+            --wp--preset--gradient--luminous-dusk: linear-gradient(135deg, rgb(255, 203, 112) 0%, rgb(199, 81, 192) 50%, rgb(65, 88, 208) 100%);
+            --wp--preset--gradient--pale-ocean: linear-gradient(135deg, rgb(255, 245, 203) 0%, rgb(182, 227, 212) 50%, rgb(51, 167, 181) 100%);
+            --wp--preset--gradient--electric-grass: linear-gradient(135deg, rgb(202, 248, 128) 0%, rgb(113, 206, 126) 100%);
+            --wp--preset--gradient--midnight: linear-gradient(135deg, rgb(2, 3, 129) 0%, rgb(40, 116, 252) 100%);
+            --wp--preset--duotone--dark-grayscale: url('#wp-duotone-dark-grayscale');
+            --wp--preset--duotone--grayscale: url('#wp-duotone-grayscale');
+            --wp--preset--duotone--purple-yellow: url('#wp-duotone-purple-yellow');
+            --wp--preset--duotone--blue-red: url('#wp-duotone-blue-red');
+            --wp--preset--duotone--midnight: url('#wp-duotone-midnight');
+            --wp--preset--duotone--magenta-yellow: url('#wp-duotone-magenta-yellow');
+            --wp--preset--duotone--purple-green: url('#wp-duotone-purple-green');
+            --wp--preset--duotone--blue-orange: url('#wp-duotone-blue-orange');
+            --wp--preset--font-size--small: 13px;
+            --wp--preset--font-size--medium: 20px;
+            --wp--preset--font-size--large: 36px;
+            --wp--preset--font-size--x-large: 42px;
+        }
+
+        .has-black-color {
+            color: var(--wp--preset--color--black) !important;
+        }
+
+        .has-cyan-bluish-gray-color {
+            color: var(--wp--preset--color--cyan-bluish-gray) !important;
+        }
+
+        .has-white-color {
+            color: var(--wp--preset--color--white) !important;
+        }
+
+        .has-pale-pink-color {
+            color: var(--wp--preset--color--pale-pink) !important;
+        }
+
+        .has-vivid-red-color {
+            color: var(--wp--preset--color--vivid-red) !important;
+        }
+
+        .has-luminous-vivid-orange-color {
+            color: var(--wp--preset--color--luminous-vivid-orange) !important;
+        }
+
+        .has-luminous-vivid-amber-color {
+            color: var(--wp--preset--color--luminous-vivid-amber) !important;
+        }
+
+        .has-light-green-cyan-color {
+            color: var(--wp--preset--color--light-green-cyan) !important;
+        }
+
+        .has-vivid-green-cyan-color {
+            color: var(--wp--preset--color--vivid-green-cyan) !important;
+        }
+
+        .has-pale-cyan-blue-color {
+            color: var(--wp--preset--color--pale-cyan-blue) !important;
+        }
+
+        .has-vivid-cyan-blue-color {
+            color: var(--wp--preset--color--vivid-cyan-blue) !important;
+        }
+
+        .has-vivid-purple-color {
+            color: var(--wp--preset--color--vivid-purple) !important;
+        }
+
+        .has-black-background-color {
+            background-color: var(--wp--preset--color--black) !important;
+        }
+
+        .has-cyan-bluish-gray-background-color {
+            background-color: var(--wp--preset--color--cyan-bluish-gray) !important;
+        }
+
+        .has-white-background-color {
+            background-color: var(--wp--preset--color--white) !important;
+        }
+
+        .has-pale-pink-background-color {
+            background-color: var(--wp--preset--color--pale-pink) !important;
+        }
+
+        .has-vivid-red-background-color {
+            background-color: var(--wp--preset--color--vivid-red) !important;
+        }
+
+        .has-luminous-vivid-orange-background-color {
+            background-color: var(--wp--preset--color--luminous-vivid-orange) !important;
+        }
+
+        .has-luminous-vivid-amber-background-color {
+            background-color: var(--wp--preset--color--luminous-vivid-amber) !important;
+        }
+
+        .has-light-green-cyan-background-color {
+            background-color: var(--wp--preset--color--light-green-cyan) !important;
+        }
+
+        .has-vivid-green-cyan-background-color {
+            background-color: var(--wp--preset--color--vivid-green-cyan) !important;
+        }
+
+        .has-pale-cyan-blue-background-color {
+            background-color: var(--wp--preset--color--pale-cyan-blue) !important;
+        }
+
+        .has-vivid-cyan-blue-background-color {
+            background-color: var(--wp--preset--color--vivid-cyan-blue) !important;
+        }
+
+        .has-vivid-purple-background-color {
+            background-color: var(--wp--preset--color--vivid-purple) !important;
+        }
+
+        .has-black-border-color {
+            border-color: var(--wp--preset--color--black) !important;
+        }
+
+        .has-cyan-bluish-gray-border-color {
+            border-color: var(--wp--preset--color--cyan-bluish-gray) !important;
+        }
+
+        .has-white-border-color {
+            border-color: var(--wp--preset--color--white) !important;
+        }
+
+        .has-pale-pink-border-color {
+            border-color: var(--wp--preset--color--pale-pink) !important;
+        }
+
+        .has-vivid-red-border-color {
+            border-color: var(--wp--preset--color--vivid-red) !important;
+        }
+
+        .has-luminous-vivid-orange-border-color {
+            border-color: var(--wp--preset--color--luminous-vivid-orange) !important;
+        }
+
+        .has-luminous-vivid-amber-border-color {
+            border-color: var(--wp--preset--color--luminous-vivid-amber) !important;
+        }
+
+        .has-light-green-cyan-border-color {
+            border-color: var(--wp--preset--color--light-green-cyan) !important;
+        }
+
+        .has-vivid-green-cyan-border-color {
+            border-color: var(--wp--preset--color--vivid-green-cyan) !important;
+        }
+
+        .has-pale-cyan-blue-border-color {
+            border-color: var(--wp--preset--color--pale-cyan-blue) !important;
+        }
+
+        .has-vivid-cyan-blue-border-color {
+            border-color: var(--wp--preset--color--vivid-cyan-blue) !important;
+        }
+
+        .has-vivid-purple-border-color {
+            border-color: var(--wp--preset--color--vivid-purple) !important;
+        }
+
+        .has-vivid-cyan-blue-to-vivid-purple-gradient-background {
+            background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;
+        }
+
+        .has-light-green-cyan-to-vivid-green-cyan-gradient-background {
+            background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;
+        }
+
+        .has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background {
+            background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;
+        }
+
+        .has-luminous-vivid-orange-to-vivid-red-gradient-background {
+            background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;
+        }
+
+        .has-very-light-gray-to-cyan-bluish-gray-gradient-background {
+            background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;
+        }
+
+        .has-cool-to-warm-spectrum-gradient-background {
+            background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;
+        }
+
+        .has-blush-light-purple-gradient-background {
+            background: var(--wp--preset--gradient--blush-light-purple) !important;
+        }
+
+        .has-blush-bordeaux-gradient-background {
+            background: var(--wp--preset--gradient--blush-bordeaux) !important;
+        }
+
+        .has-luminous-dusk-gradient-background {
+            background: var(--wp--preset--gradient--luminous-dusk) !important;
+        }
+
+        .has-pale-ocean-gradient-background {
+            background: var(--wp--preset--gradient--pale-ocean) !important;
+        }
+
+        .has-electric-grass-gradient-background {
+            background: var(--wp--preset--gradient--electric-grass) !important;
+        }
+
+        .has-midnight-gradient-background {
+            background: var(--wp--preset--gradient--midnight) !important;
+        }
+
+        .has-small-font-size {
+            font-size: var(--wp--preset--font-size--small) !important;
+        }
+
+        .has-medium-font-size {
+            font-size: var(--wp--preset--font-size--medium) !important;
+        }
+
+        .has-large-font-size {
+            font-size: var(--wp--preset--font-size--large) !important;
+        }
+
+        .has-x-large-font-size {
+            font-size: var(--wp--preset--font-size--x-large) !important;
+        }
+    </style>
+
+    <style id="booked-css-inline-css" type="text/css">
+        #ui-datepicker-div.booked_custom_date_picker table.ui-datepicker-calendar tbody td a.ui-state-active, #ui-datepicker-div.booked_custom_date_picker table.ui-datepicker-calendar tbody td a.ui-state-active:hover, body #booked-profile-page input[type=submit].button-primary:hover, body .booked-list-view button.button:hover, body .booked-list-view input[type=submit].button-primary:hover, body div.booked-calendar input[type=submit].button-primary:hover, body .booked-modal input[type=submit].button-primary:hover, body div.booked-calendar .bc-head, body div.booked-calendar .bc-head .bc-col, body div.booked-calendar .booked-appt-list .timeslot .timeslot-people button:hover, body #booked-profile-page .booked-profile-header, body #booked-profile-page .booked-tabs li.active a, body #booked-profile-page .booked-tabs li.active a:hover, body #booked-profile-page .appt-block .google-cal-button > a:hover, #ui-datepicker-div.booked_custom_date_picker .ui-datepicker-header {
+            background: #0073AA !important;
+        }
+
+            body #booked-profile-page input[type=submit].button-primary:hover, body div.booked-calendar input[type=submit].button-primary:hover, body .booked-list-view button.button:hover, body .booked-list-view input[type=submit].button-primary:hover, body .booked-modal input[type=submit].button-primary:hover, body div.booked-calendar .bc-head .bc-col, body div.booked-calendar .booked-appt-list .timeslot .timeslot-people button:hover, body #booked-profile-page .booked-profile-header, body #booked-profile-page .appt-block .google-cal-button > a:hover {
+                border-color: #0073AA !important;
+            }
+
+        body div.booked-calendar .bc-row.days, body div.booked-calendar .bc-row.days .bc-col, body .booked-calendarSwitcher.calendar, body #booked-profile-page .booked-tabs, #ui-datepicker-div.booked_custom_date_picker table.ui-datepicker-calendar thead, #ui-datepicker-div.booked_custom_date_picker table.ui-datepicker-calendar thead th {
+            background: #015e8c !important;
+        }
+
+            body div.booked-calendar .bc-row.days .bc-col, body #booked-profile-page .booked-tabs {
+                border-color: #015e8c !important;
+            }
+
+                #ui-datepicker-div.booked_custom_date_picker table.ui-datepicker-calendar tbody td.ui-datepicker-today a, #ui-datepicker-div.booked_custom_date_picker table.ui-datepicker-calendar tbody td.ui-datepicker-today a:hover, body #booked-profile-page input[type=submit].button-primary, body div.booked-calendar input[type=submit].button-primary, body .booked-list-view button.button, body .booked-list-view input[type=submit].button-primary, body .booked-list-view button.button, body .booked-list-view input[type=submit].button-primary, body .booked-modal input[type=submit].button-primary, body div.booked-calendar .booked-appt-list .timeslot .timeslot-people button, body #booked-profile-page .booked-profile-appt-list .appt-block.approved .status-block, body #booked-profile-page .appt-block .google-cal-button > a, body .booked-modal p.booked-title-bar, body div.booked-calendar .bc-col:hover .date span, body .booked-list-view a.booked_list_date_picker_trigger.booked-dp-active, body .booked-list-view a.booked_list_date_picker_trigger.booked-dp-active:hover, .booked-ms-modal .booked-book-appt, body #booked-profile-page .booked-tabs li a .counter {
+                    background: #56C477;
+                }
+
+                    body #booked-profile-page input[type=submit].button-primary, body div.booked-calendar input[type=submit].button-primary, body .booked-list-view button.button, body .booked-list-view input[type=submit].button-primary, body .booked-list-view button.button, body .booked-list-view input[type=submit].button-primary, body .booked-modal input[type=submit].button-primary, body #booked-profile-page .appt-block .google-cal-button > a, body div.booked-calendar .booked-appt-list .timeslot .timeslot-people button, body .booked-list-view a.booked_list_date_picker_trigger.booked-dp-active, body .booked-list-view a.booked_list_date_picker_trigger.booked-dp-active:hover {
+                        border-color: #56C477;
+                    }
+
+        body .booked-modal .bm-window p i.fa, body .booked-modal .bm-window a, body .booked-appt-list .booked-public-appointment-title, body .booked-modal .bm-window p.appointment-title, .booked-ms-modal.visible:hover .booked-book-appt {
+            color: #56C477;
+        }
+
+        .booked-appt-list .timeslot.has-title .booked-public-appointment-title {
+            color: inherit;
+        }
+    </style>
+
+    @*<link rel="stylesheet" id="rabbit_css-css" href="../../export.qodethemes.com/_toolbar/assets/css/rbt-modulesd42d.css?ver=6.0.8" type="text/css" media="all" />*@
+    <style id="woocommerce-inline-inline-css" type="text/css">
+        .woocommerce form .form-row .required {
+            visibility: visible;
+        }
+    </style>
+
+    <style id="curly-mkdf-woo-inline-css" type="text/css">
+        .page-id-469.mkdf-boxed .mkdf-wrapper {
+            background-attachment: fixed;
+        }
+
+        .page-id-469 .mkdf-content .mkdf-content-inner > .mkdf-container > .mkdf-container-inner, .page-id-469 .mkdf-content .mkdf-content-inner > .mkdf-full-width > .mkdf-full-width-inner {
+            padding: 0px;
+        }
+
+        .page-id-469 .mkdf-content .mkdf-content-inner > .mkdf-container > .mkdf-container-inner, .page-id-469 .mkdf-content .mkdf-content-inner > .mkdf-full-width > .mkdf-full-width-inner {
+            padding: 0px;
+        }
+
+        .mkdf-smooth-transition-loader {
+            background-color: #0a0a0a;
+        }
+    </style>
+
+
+    <script type="text/javascript" src="~/Themes/wp-includes/js/jquery/jquery.minaf6c.js?ver=3.6.0" id="jquery-core-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-includes/js/jquery/jquery-migrate.mind617.js?ver=3.3.2" id="jquery-migrate-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/revslider/public/assets/js/rbtools.min0660.js?ver=6.6.5" async id="tp-tools-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/revslider/public/assets/js/rs6.min0660.js?ver=6.6.5" async id="revmin-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.mindc32.js?ver=2.7.0-wc.7.0.0" id="jquery-blockui-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min823d.js?ver=7.0.0" id="wc-add-to-cart-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/wp-user-avatar/assets/flatpickr/flatpickr.minb2f9.js?ver=4.3.0" id="ppress-flatpickr-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/wp-user-avatar/assets/select2/select2.minb2f9.js?ver=4.3.0" id="ppress-select2-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/js_composer/assets/js/vendors/woocommerce-add-to-cartf7be.js?ver=6.10.0" id="vc_woocommerce-add-to-cart-js-js"></script>
+    @*<script type="text/javascript" id="booked-wc-fe-functions-js-extra">
+            /* <![CDATA[ */
+            var booked_wc_variables = { "prefix": "booked_wc_", "ajaxurl": "https:\/\/curly.qodeinteractive.com\/wp-admin\/admin-ajax.php", "i18n_confirm_appt_edit": "Are you sure you want to change the appointment date? By doing so, the appointment date will need to be approved again.", "i18n_pay": "Are you sure you want to add the appointment to cart and go to checkout?", "i18n_mark_paid": "Are you sure you want to mark this appointment as \"Paid\"?", "i18n_paid": "Paid", "i18n_awaiting_payment": "Awaiting Payment", "checkout_page": "https:\/\/curly.qodeinteractive.com\/checkout\/" };
+            /* ]]> */
+        </script>*@
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/booked/includes/add-ons/woocommerce-payments/js/frontend-functionsd42d.js?ver=6.0.8" id="booked-wc-fe-functions-js"></script>
+
+    @*<script type="text/javascript">
+            (function(url) {
+                if (/(?:Chrome\/26\.0\.1410\.63 Safari\/537\.31|WordfenceTestMonBot)/.test(navigator.userAgent)) {
+                    return;
+                }
+                var addEvent = function(evt, handler) {
+                    if (window.addEventListener) {
+                        document.addEventListener(evt, handler, false);
+                    } else if (window.attachEvent) {
+                        document.attachEvent('on' + evt, handler);
+                    }
+                };
+                var removeEvent = function(evt, handler) {
+                    if (window.removeEventListener) {
+                        document.removeEventListener(evt, handler, false);
+                    } else if (window.detachEvent) {
+                        document.detachEvent('on' + evt, handler);
+                    }
+                };
+                var evts = 'contextmenu dblclick drag dragend dragenter dragleave dragover dragstart drop keydown keypress keyup mousedown mousemove mouseout mouseover mouseup mousewheel scroll'.split(' ');
+                var logHuman = function() {
+                    if (window.wfLogHumanRan) {
+                        return;
+                    }
+                    window.wfLogHumanRan = true;
+                    var wfscr = document.createElement('script');
+                    wfscr.type = 'text/javascript';
+                    wfscr.async = true;
+                    wfscr.src = url + '&r=' + Math.random();
+                    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(wfscr);
+                    for (var i = 0; i < evts.length; i++) {
+                        removeEvent(evts[i], logHuman);
+                    }
+                };
+                for (var i = 0; i < evts.length; i++) {
+                    addEvent(evts[i], logHuman);
+                }
+            })('../index389f.html?wordfence_lh=1&amp;hid=FDF025DA5E84555A750C111E2DDD6268');
+        </script>*@
+
+    <noscript>
+        <style>
+            .woocommerce-product-gallery {
+                opacity: 1 !important;
+            }
+        </style>
+    </noscript>
+
+
+    <script>
+        function setREVStartSize(e) {
+            //window.requestAnimationFrame(function() {
+            window.RSIW = window.RSIW === undefined ? window.innerWidth : window.RSIW;
+            window.RSIH = window.RSIH === undefined ? window.innerHeight : window.RSIH;
+            try {
+                var pw = document.getElementById(e.c).parentNode.offsetWidth,
+                    newh;
+                pw = pw === 0 || isNaN(pw) || (e.l == "fullwidth" || e.layout == "fullwidth") ? window.RSIW : pw;
+                e.tabw = e.tabw === undefined ? 0 : parseInt(e.tabw);
+                e.thumbw = e.thumbw === undefined ? 0 : parseInt(e.thumbw);
+                e.tabh = e.tabh === undefined ? 0 : parseInt(e.tabh);
+                e.thumbh = e.thumbh === undefined ? 0 : parseInt(e.thumbh);
+                e.tabhide = e.tabhide === undefined ? 0 : parseInt(e.tabhide);
+                e.thumbhide = e.thumbhide === undefined ? 0 : parseInt(e.thumbhide);
+                e.mh = e.mh === undefined || e.mh == "" || e.mh === "auto" ? 0 : parseInt(e.mh, 0);
+                if (e.layout === "fullscreen" || e.l === "fullscreen")
+                    newh = Math.max(e.mh, window.RSIH);
+                else {
+                    e.gw = Array.isArray(e.gw) ? e.gw : [e.gw];
+                    for (var i in e.rl) if (e.gw[i] === undefined || e.gw[i] === 0) e.gw[i] = e.gw[i - 1];
+                    e.gh = e.el === undefined || e.el === "" || (Array.isArray(e.el) && e.el.length == 0) ? e.gh : e.el;
+                    e.gh = Array.isArray(e.gh) ? e.gh : [e.gh];
+                    for (var i in e.rl) if (e.gh[i] === undefined || e.gh[i] === 0) e.gh[i] = e.gh[i - 1];
+
+                    var nl = new Array(e.rl.length),
+                        ix = 0,
+                        sl;
+                    e.tabw = e.tabhide >= pw ? 0 : e.tabw;
+                    e.thumbw = e.thumbhide >= pw ? 0 : e.thumbw;
+                    e.tabh = e.tabhide >= pw ? 0 : e.tabh;
+                    e.thumbh = e.thumbhide >= pw ? 0 : e.thumbh;
+                    for (var i in e.rl) nl[i] = e.rl[i] < window.RSIW ? 0 : e.rl[i];
+                    sl = nl[0];
+                    for (var i in nl)
+                        if (sl > nl[i] && nl[i] > 0) {
+                            sl = nl[i];
+                            ix = i;
+                        }
+                    var m = pw > (e.gw[ix] + e.tabw + e.thumbw) ? 1 : (pw - (e.tabw + e.thumbw)) / (e.gw[ix]);
+                    newh = (e.gh[ix] * m) + (e.tabh + e.thumbh);
+                }
+                var el = document.getElementById(e.c);
+                if (el !== null && el) el.style.height = newh + "px";
+                el = document.getElementById(e.c + "_wrapper");
+                if (el !== null && el) {
+                    el.style.height = newh + "px";
+                    el.style.display = "block";
+                }
+            } catch (e) {
+                console.log("Failure at Presize of Slider:" + e)
+            }
+            //});
+        };
+    </script>
+    <style type="text/css" id="wp-custom-css">
+        .mkdf-parallax-row-holder {
+            background-size: cover;
+        }
+    </style>
+    <style type="text/css" data-type="vc_shortcodes-custom-css">
+        .vc_custom_1524133282740 {
+            padding-top: 54px !important;
+            padding-bottom: 170px !important;
+        }
+
+        .vc_custom_1523953908602 {
+            padding-top: 109px !important;
+            padding-bottom: 101px !important;
+        }
+
+        .vc_custom_1524735991918 {
+            padding-top: 196px !important;
+            padding-bottom: 175px !important;
+        }
+
+        .vc_custom_1523352388656 {
+            padding-top: 200px !important;
+            padding-bottom: 169px !important;
+        }
+
+        .vc_custom_1523356122130 {
+            padding-top: 0px !important;
+            padding-right: 0px !important;
+            padding-bottom: 0px !important;
+            padding-left: 0px !important;
+        }
+
+        .vc_custom_1524134617548 {
+            padding-top: 0px !important;
+            padding-right: 0px !important;
+            padding-bottom: 0px !important;
+            padding-left: 0px !important;
+        }
+    </style>
+    <noscript>
+        <style>
+            .wpb_animate_when_almost_visible {
+                opacity: 1;
+            }
+        </style>
+    </noscript>
+  
+</head>
+
+<body class="page-template page-template-full-width page-template-full-width-php page page-id-469 theme-curly mkdf-business-2.0.3 curly-core-2.1.6 woocommerce-no-js qodef-qi--no-touch qi-addons-for-elementor-1.5.4 curly-ver-2.9 mkdf-grid-1300 mkdf-wide-dropdown-menu-content-in-grid mkdf-dark-header mkdf-sticky-header-on-scroll-down-up mkdf-dropdown-animate-height mkdf-header-standard mkdf-menu-area-shadow-disable mkdf-menu-area-in-grid-shadow-disable mkdf-menu-area-border-disable mkdf-menu-area-in-grid-border-disable mkdf-logo-area-border-disable mkdf-side-menu-slide-from-right mkdf-woocommerce-columns-3 mkdf-woo-normal-space mkdf-woo-pl-info-below-image mkdf-woo-single-thumb-on-left-side mkdf-woo-single-has-pretty-photo mkdf-default-mobile-header mkdf-sticky-up-mobile-header mkdf-search-covers-header wpb-js-composer js-comp-ver-6.10.0 vc_responsive elementor-default elementor-kit-4718 elementor-page elementor-page-469" itemscope itemtype="http://schema.org/WebPage">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;"><defs><filter id="wp-duotone-dark-grayscale"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB"><feFuncR type="table" tableValues="0 0.49803921568627" /><feFuncG type="table" tableValues="0 0.49803921568627" /><feFuncB type="table" tableValues="0 0.49803921568627" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;"><defs><filter id="wp-duotone-grayscale"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB"><feFuncR type="table" tableValues="0 1" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0 1" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;"><defs><filter id="wp-duotone-purple-yellow"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB"><feFuncR type="table" tableValues="0.54901960784314 0.98823529411765" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0.71764705882353 0.25490196078431" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;"><defs><filter id="wp-duotone-blue-red"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB"><feFuncR type="table" tableValues="0 1" /><feFuncG type="table" tableValues="0 0.27843137254902" /><feFuncB type="table" tableValues="0.5921568627451 0.27843137254902" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;"><defs><filter id="wp-duotone-midnight"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB"><feFuncR type="table" tableValues="0 0" /><feFuncG type="table" tableValues="0 0.64705882352941" /><feFuncB type="table" tableValues="0 1" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;"><defs><filter id="wp-duotone-magenta-yellow"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB"><feFuncR type="table" tableValues="0.78039215686275 1" /><feFuncG type="table" tableValues="0 0.94901960784314" /><feFuncB type="table" tableValues="0.35294117647059 0.47058823529412" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;"><defs><filter id="wp-duotone-purple-green"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB"><feFuncR type="table" tableValues="0.65098039215686 0.40392156862745" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0.44705882352941 0.4" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;"><defs><filter id="wp-duotone-blue-orange"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB"><feFuncR type="table" tableValues="0.098039215686275 1" /><feFuncG type="table" tableValues="0 0.66274509803922" /><feFuncB type="table" tableValues="0.84705882352941 0.41960784313725" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg>
+@*<section class="mkdf-side-menu">
+                <a class="mkdf-close-side-menu mkdf-close-side-menu-svg-path" href="#">
+                    <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="18px" height="18px" viewBox="0 0 18 18" enable-background="new 0 0 18 18" xml:space="preserve">
+        <rect x="-0.5" y="8" transform="matrix(0.7071 -0.7071 0.7071 0.7071 -3.7279 9)" width="19.001" height="2" />
+        <rect x="-0.5" y="8" transform="matrix(0.7071 0.7071 -0.7071 0.7071 9.0003 -3.7281)" width="19" height="2" />
+        </svg>
+                </a>
+                <div id="media_image-8" class="widget mkdf-sidearea widget_media_image">
+                    <a href="../index.html"><img width="156" height="35" src="~/Themes/wp-content/uploads/2018/05/sidearea-logo.png" class="image wp-image-3758  attachment-full size-full" alt="i" loading="lazy" style="max-width: 100%; height: auto;" srcset="https://curly.qodeinteractive.com/wp-content/uploads/2018/05/sidearea-logo.png 156w, https://curly.qodeinteractive.com/wp-content/uploads/2018/05/sidearea-logo-150x35.png 150w" sizes="(max-width: 156px) 100vw, 156px" /></a>
+                </div>
+                <div class="widget mkdf-working-hours-widget ">
+                    <div class="mkdf-wh-wrapper" style="width: 100%">
+                        <div class="mkdf-wh-holder">
+                            <div class="mkdf-wh-holder-inner">
+                                <ul class="mkdf-wh-items">
+                                    <li class="mkdf-wh-item clearfix">
+                                        <p class="mkdf-wh-day">
+                                            Working Days
+                                        </p>
+                                        <p class="mkdf-wh-hours">
+                                            <span class="mkdf-wh-from">9AM</span>
+                                            <span class="mkdf-wh-delimiter">-</span>
+                                            <span class="mkdf-wh-to">9PM</span>
+                                        </p>
+                                    </li>
+                                    <li class="mkdf-wh-item clearfix">
+                                        <p class="mkdf-wh-day">
+                                            Saturday
+                                        </p>
+                                        <p class="mkdf-wh-hours">
+                                            <span class="mkdf-wh-from">10AM</span>
+                                            <span class="mkdf-wh-delimiter">-</span>
+                                            <span class="mkdf-wh-to">8PM</span>
+                                        </p>
+                                    </li>
+                                    <li class="mkdf-wh-item clearfix">
+                                        <p class="mkdf-wh-day">
+                                            Sunday
+                                        </p>
+                                        <p class="mkdf-wh-hours">
+                                            <span class="mkdf-wh-from">Closed</span>
+                                        </p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="widget mkdf-social-icons-group-widget text-align-left">
+                    <a class="mkdf-social-icon-widget-holder mkdf-icon-has-hover" style="font-size: 15px" href="https://www.facebook.com/QodeInteractive/" target="_blank">
+                        <span class="mkdf-social-icon-widget fa fa-facebook"></span>
+                    </a>
+                    <a class="mkdf-social-icon-widget-holder mkdf-icon-has-hover" style="font-size: 15px" href="https://twitter.com/QodeInteractive" target="_blank">
+                        <span class="mkdf-social-icon-widget fa fa-twitter"></span>
+                    </a>
+                    <a class="mkdf-social-icon-widget-holder mkdf-icon-has-hover" style="font-size: 15px" href="https://www.instagram.com/qodeinteractive/" target="_blank">
+                        <span class="mkdf-social-icon-widget fa fa-instagram"></span>
+                    </a>
+                    <a class="mkdf-social-icon-widget-holder mkdf-icon-has-hover" style="font-size: 15px" href="https://www.linkedin.com/company/qode-themes/" target="_blank">
+                        <span class="mkdf-social-icon-widget fa fa-linkedin"></span>
+                    </a>
+                </div>
+            </section>*@
+
+    <div class="mkdf-wrapper">
+        <div class="mkdf-wrapper-inner">
+
+            @await Component.InvokeAsync("DesktopHeader")
+            @await Component.InvokeAsync("MobilHeader")
+
+            @RenderBody()
+            <a id="mkdf-back-to-top" href="#">
+                <span class="mkdf-arrow"></span>
+            </a>
+            @await Component.InvokeAsync("Footer")
+
+        </div>
+
+
+    </div>
+    @*<script data-cfasync="false" src="../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>*@
+    <script>
+        window.RS_MODULES = window.RS_MODULES || {};
+        window.RS_MODULES.modules = window.RS_MODULES.modules || {};
+        window.RS_MODULES.waiting = window.RS_MODULES.waiting || [];
+        window.RS_MODULES.defered = false;
+        window.RS_MODULES.moduleWaiting = window.RS_MODULES.moduleWaiting || {};
+        window.RS_MODULES.type = 'compiled';
+    </script>
+    <div class="rbt-toolbar" data-theme="Curly" data-featured data-button-position="70%" data-button-horizontal="right" data-button-alt="no"></div>
+
+    <script type="text/html" id="wpb-modifications">
+    </script><link href="https://fonts.googleapis.com/css?family=Montserrat:700%2C500&amp;display=swap" rel="stylesheet" property="stylesheet" media="all" type="text/css">
+    <script>
+        if (typeof revslider_showDoubleJqueryError === "undefined") { function revslider_showDoubleJqueryError(sliderID) { console.log("You have some jquery.js library include that comes after the Slider Revolution files js inclusion."); console.log("To fix this, you can:"); console.log("1. Set 'Module General Options' -> 'Advanced' -> 'jQuery & OutPut Filters' -> 'Put JS to Body' to on"); console.log("2. Find the double jQuery.js inclusion and remove it"); return "Double Included jQuery Library"; } }
+    </script>
+    <link rel="stylesheet" id="rs-plugin-settings-css" href="~/Themes/wp-content/plugins/revslider/public/assets/css/rs60660.css?ver=6.6.5" type="text/css" media="all" />
+    <style id="rs-plugin-settings-inline-css" type="text/css">
+        #rev_slider_2_1_wrapper .curly-navigation.tparrows {
+            position: absolute;
+            top: 0;
+            width: 50%;
+            height: 100%;
+            background: none
+        }
+
+            #rev_slider_2_1_wrapper .curly-navigation.tparrows:before {
+                display: none
+            }
+
+        #rev_slider_2_1_wrapper .curly-navigation.tp-leftarrow {
+            left: 0
+        }
+
+        #rev_slider_2_1_wrapper .curly-navigation.tp-rightarrow {
+            right: 0
+        }
+
+        #rev_slider_2_1_wrapper .curly-navigation.tp-leftarrow.rs-touchhover {
+            cursor: url(~/Themes/wp-content/themes/curly/assets/img/arrow-left.png),auto
+        }
+
+        #rev_slider_2_1_wrapper .curly-navigation.tp-rightarrow.rs-touchhover {
+            cursor: url(https://curly.qodeinteractive.com/wp-content/themes/curly/assets/img/arrow-right.png),auto
+        }
+
+        #rev_slider_2_1_wrapper .curly-navigation.tp-bullets {
+        }
+
+        #rev_slider_2_1_wrapper .curly-navigation .tp-bullet {
+            background-color: #c9c9c9;
+            border-radius: 3em;
+            box-sizing: border-box;
+            display: inline-block;
+            height: 10px;
+            margin: 0 6px;
+            vertical-align: middle;
+            width: 10px;
+            -webkit-transition: background-color .2s ease-out;
+            -moz-transition: background-color .2s ease-out;
+            transition: background-color .2s ease-out
+        }
+
+            #rev_slider_2_1_wrapper .curly-navigation .tp-bullet.selected {
+                background-color: #5e5e5e
+            }
+
+            #rev_slider_2_1_wrapper .curly-navigation .tp-bullet.rs-touchhover {
+                background-color: #5e5e5e
+            }
+    </style>
+    <script type="text/javascript" src="~/Themes/wp-includes/js/jquery/ui/core.min0028.js?ver=1.13.1" id="jquery-ui-core-js"></script>
+    @*<script type="text/javascript" src="~/Themes/wp-includes/js/jquery/ui/datepicker.min0028.js?ver=1.13.1" id="jquery-ui-datepicker-js"></script>*@
+    @*<script type="text/javascript" id="jquery-ui-datepicker-js-after">
+        jQuery(function (jQuery) { jQuery.datepicker.setDefaults({ "closeText": "Close", "currentText": "Today", "monthNames": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], "monthNamesShort": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], "nextText": "Next", "prevText": "Previous", "dayNames": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "dayNamesShort": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], "dayNamesMin": ["S", "M", "T", "W", "T", "F", "S"], "dateFormat": "MM d, yy", "firstDay": 1, "isRTL": false }); });
+    </script>*@
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/booked/assets/js/spin.min7406.js?ver=2.0.1" id="booked-spin-js-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/booked/assets/js/spin.jquery7406.js?ver=2.0.1" id="booked-spin-jquery-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/booked/assets/js/tooltipster/js/jquery.tooltipster.min9b70.js?ver=3.3.0" id="booked-tooltipster-js"></script>
+    <script type="text/javascript" id="booked-functions-js-extra">
+        /* <![CDATA[ */
+        var booked_js_vars = { "ajax_url": "https:\/\/curly.qodeinteractive.com\/wp-admin\/admin-ajax.php", "profilePage": "", "publicAppointments": "", "i18n_confirm_appt_delete": "Are you sure you want to cancel this appointment?", "i18n_please_wait": "Please wait ...", "i18n_wrong_username_pass": "Wrong username\/password combination.", "i18n_fill_out_required_fields": "Please fill out all required fields.", "i18n_guest_appt_required_fields": "Please enter your name to book an appointment.", "i18n_appt_required_fields": "Please enter your name, your email address and choose a password to book an appointment.", "i18n_appt_required_fields_guest": "Please fill in all \"Information\" fields.", "i18n_password_reset": "Please check your email for instructions on resetting your password.", "i18n_password_reset_error": "That username or email is not recognized." };
+        /* ]]> */
+    </script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/booked/assets/js/functions7793.js?ver=2.4" id="booked-functions-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/contact-form-7/includes/swv/js/index77e1.js?ver=5.6.4" id="swv-js"></script>
+    <script type="text/javascript" id="contact-form-7-js-extra">
+        /* <![CDATA[ */
+        var wpcf7 = { "api": { "root": "https:\/\/curly.qodeinteractive.com\/wp-json\/", "namespace": "contact-form-7\/v1" } };
+        /* ]]> */
+    </script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/contact-form-7/includes/js/index77e1.js?ver=5.6.4" id="contact-form-7-js"></script>
+    @*<script type="text/javascript" src="../../export.qodethemes.com/_toolbar/assets/js/rbt-modulesd42d.js?ver=6.0.8" id="rabbit_js-js"></script>*@
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.minc599.js?ver=2.1.4-wc.7.0.0" id="js-cookie-js"></script>
+
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min823d.js?ver=7.0.0" id="woocommerce-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min823d.js?ver=7.0.0" id="wc-cart-fragments-js"></script>
+
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/wp-user-avatar/assets/js/frontend.minb2f9.js?ver=4.3.0" id="ppress-frontend-script-js"></script>
+
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/booked/includes/add-ons/frontend-agents/js/functions7793.js?ver=2.4" id="booked-fea-js-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/duracelltomi-google-tag-manager/js/gtm4wp-form-move-tracker34dd.js?ver=1.16.1" id="gtm4wp-form-move-tracker-js"></script>
+    <script type="text/javascript" id="qi-addons-for-elementor-script-js-extra">
+        /* <![CDATA[ */
+        var qodefQiAddonsGlobal = { "vars": { "adminBarHeight": 0, "iconArrowLeft": "<svg  xmlns=\"http:\/\/www.w3.org\/2000\/svg\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 34.2 32.3\" xml:space=\"preserve\" style=\"stroke-width: 2;\"><line x1=\"0.5\" y1=\"16\" x2=\"33.5\" y2=\"16\"\/><line x1=\"0.3\" y1=\"16.5\" x2=\"16.2\" y2=\"0.7\"\/><line x1=\"0\" y1=\"15.4\" x2=\"16.2\" y2=\"31.6\"\/><\/svg>", "iconArrowRight": "<svg  xmlns=\"http:\/\/www.w3.org\/2000\/svg\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 34.2 32.3\" xml:space=\"preserve\" style=\"stroke-width: 2;\"><line x1=\"0\" y1=\"16\" x2=\"33\" y2=\"16\"\/><line x1=\"17.3\" y1=\"0.7\" x2=\"33.2\" y2=\"16.5\"\/><line x1=\"17.3\" y1=\"31.6\" x2=\"33.5\" y2=\"15.4\"\/><\/svg>", "iconClose": "<svg  xmlns=\"http:\/\/www.w3.org\/2000\/svg\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 9.1 9.1\" xml:space=\"preserve\"><g><path d=\"M8.5,0L9,0.6L5.1,4.5L9,8.5L8.5,9L4.5,5.1L0.6,9L0,8.5L4,4.5L0,0.6L0.6,0L4.5,4L8.5,0z\"\/><\/g><\/svg>" } };
+        /* ]]> */
+    </script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/qi-addons-for-elementor/assets/js/main.mind42d.js?ver=6.0.8" id="qi-addons-for-elementor-script-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-includes/js/jquery/ui/tabs.min0028.js?ver=1.13.1" id="jquery-ui-tabs-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-includes/js/jquery/ui/accordion.min0028.js?ver=1.13.1" id="jquery-ui-accordion-js"></script>
+    <script type="text/javascript" id="mediaelement-core-js-before">
+        var mejsL10n = { "language": "en", "strings": { "mejs.download-file": "Download File", "mejs.install-flash": "You are using a browser that does not have Flash player enabled or installed. Please turn on your Flash player plugin or download the latest version from https:\/\/get.adobe.com\/flashplayer\/", "mejs.fullscreen": "Fullscreen", "mejs.play": "Play", "mejs.pause": "Pause", "mejs.time-slider": "Time Slider", "mejs.time-help-text": "Use Left\/Right Arrow keys to advance one second, Up\/Down arrows to advance ten seconds.", "mejs.live-broadcast": "Live Broadcast", "mejs.volume-help-text": "Use Up\/Down Arrow keys to increase or decrease volume.", "mejs.unmute": "Unmute", "mejs.mute": "Mute", "mejs.volume-slider": "Volume Slider", "mejs.video-player": "Video Player", "mejs.audio-player": "Audio Player", "mejs.captions-subtitles": "Captions\/Subtitles", "mejs.captions-chapters": "Chapters", "mejs.none": "None", "mejs.afrikaans": "Afrikaans", "mejs.albanian": "Albanian", "mejs.arabic": "Arabic", "mejs.belarusian": "Belarusian", "mejs.bulgarian": "Bulgarian", "mejs.catalan": "Catalan", "mejs.chinese": "Chinese", "mejs.chinese-simplified": "Chinese (Simplified)", "mejs.chinese-traditional": "Chinese (Traditional)", "mejs.croatian": "Croatian", "mejs.czech": "Czech", "mejs.danish": "Danish", "mejs.dutch": "Dutch", "mejs.english": "English", "mejs.estonian": "Estonian", "mejs.filipino": "Filipino", "mejs.finnish": "Finnish", "mejs.french": "French", "mejs.galician": "Galician", "mejs.german": "German", "mejs.greek": "Greek", "mejs.haitian-creole": "Haitian Creole", "mejs.hebrew": "Hebrew", "mejs.hindi": "Hindi", "mejs.hungarian": "Hungarian", "mejs.icelandic": "Icelandic", "mejs.indonesian": "Indonesian", "mejs.irish": "Irish", "mejs.italian": "Italian", "mejs.japanese": "Japanese", "mejs.korean": "Korean", "mejs.latvian": "Latvian", "mejs.lithuanian": "Lithuanian", "mejs.macedonian": "Macedonian", "mejs.malay": "Malay", "mejs.maltese": "Maltese", "mejs.norwegian": "Norwegian", "mejs.persian": "Persian", "mejs.polish": "Polish", "mejs.portuguese": "Portuguese", "mejs.romanian": "Romanian", "mejs.russian": "Russian", "mejs.serbian": "Serbian", "mejs.slovak": "Slovak", "mejs.slovenian": "Slovenian", "mejs.spanish": "Spanish", "mejs.swahili": "Swahili", "mejs.swedish": "Swedish", "mejs.tagalog": "Tagalog", "mejs.thai": "Thai", "mejs.turkish": "Turkish", "mejs.ukrainian": "Ukrainian", "mejs.vietnamese": "Vietnamese", "mejs.welsh": "Welsh", "mejs.yiddish": "Yiddish" } };
+    </script>
+    <script type="text/javascript" src="~/Themes/wp-includes/js/mediaelement/mediaelement-and-player.min08e1.js?ver=4.2.16" id="mediaelement-core-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-includes/js/mediaelement/mediaelement-migrate.mind42d.js?ver=6.0.8" id="mediaelement-migrate-js"></script>
+    <script type="text/javascript" id="mediaelement-js-extra">
+        /* <![CDATA[ */
+        var _wpmejsSettings = { "pluginPath": "\/wp-includes\/js\/mediaelement\/", "classPrefix": "mejs-", "stretching": "responsive" };
+        /* ]]> */
+    </script>
+    <script type="text/javascript" src="~/Themes/wp-includes/js/mediaelement/wp-mediaelement.mind42d.js?ver=6.0.8" id="wp-mediaelement-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/themes/curly/assets/js/modules/plugins/jquery.appeard42d.js?ver=6.0.8" id="appear-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/themes/curly/assets/js/modules/plugins/modernizr.mind42d.js?ver=6.0.8" id="modernizr-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-includes/js/hoverIntent.min3e5a.js?ver=1.10.2" id="hoverIntent-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/themes/curly/assets/js/modules/plugins/jquery.plugind42d.js?ver=6.0.8" id="jquery-plugin-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/themes/curly/assets/js/modules/plugins/owl.carousel.mind42d.js?ver=6.0.8" id="owl-carousel-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/themes/curly/assets/js/modules/plugins/jquery.waypoints.mind42d.js?ver=6.0.8" id="waypoints-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/themes/curly/assets/js/modules/plugins/fluidvids.mind42d.js?ver=6.0.8" id="fluidvids-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/js_composer/assets/lib/prettyphoto/js/jquery.prettyPhoto.minf7be.js?ver=6.10.0" id="prettyphoto-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/themes/curly/assets/js/modules/plugins/perfect-scrollbar.jquery.mind42d.js?ver=6.0.8" id="perfect-scrollbar-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/themes/curly/assets/js/modules/plugins/ScrollToPlugin.mind42d.js?ver=6.0.8" id="ScrollToPlugin-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/themes/curly/assets/js/modules/plugins/parallax.mind42d.js?ver=6.0.8" id="parallax-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/themes/curly/assets/js/modules/plugins/jquery.waitforimagesd42d.js?ver=6.0.8" id="waitforimages-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/themes/curly/assets/js/modules/plugins/jquery.easing.1.3d42d.js?ver=6.0.8" id="jquery-easing-1.3-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/js_composer/assets/lib/bower/isotope/dist/isotope.pkgd.minf7be.js?ver=6.10.0" id="isotope-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/qi-addons-for-elementor/inc/masonry/assets/js/plugins/packery-mode.pkgd.mind42d.js?ver=6.0.8" id="packery-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/themes/curly/assets/js/modules/plugins/jquery.geocomplete.mind42d.js?ver=6.0.8" id="geocomplete-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/curly-core/shortcodes/countdown/assets/js/plugins/jquery.countdown.mind42d.js?ver=6.0.8" id="countdown-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/curly-core/shortcodes/counter/assets/js/plugins/counterd42d.js?ver=6.0.8" id="counter-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/curly-core/shortcodes/counter/assets/js/plugins/absoluteCounter.mind42d.js?ver=6.0.8" id="absoluteCounter-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/qi-addons-for-elementor/inc/shortcodes/typeout-text/assets/js/plugins/typed68b3.js?ver=1" id="typed-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/curly-core/shortcodes/pie-chart/assets/js/plugins/easypiechartd42d.js?ver=6.0.8" id="easypiechart-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/curly-core/shortcodes/vertical-split-slider/assets/js/plugins/jquery.multiscroll.mind42d.js?ver=6.0.8" id="multiscroll-js"></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/woocommerce/assets/js/select2/select2.full.min8d46.js?ver=4.0.3-wc.7.0.0" id="select2-js"></script>
+    @*<script type="text/javascript" id="curly-mkdf-google-map-api-js-before">
+        window.mkdfEmptyCallback = function () { };
+    </script>*@
+    @*<script type="text/javascript" src="http://maps.googleapis.com/maps/api/js?key=AIzaSyCtZ-iiuWsyG04VgNjcmTGmldITkzywaq8&amp;callback=mkdfEmptyCallback&amp;ver=6.0.8" id="curly-mkdf-google-map-api-js"></script>*@
+    <script type="text/javascript" src="~/Themes/wp-content/themes/curly/assets/js/modules.mind42d.js?ver=6.0.8" ></script>
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/curly-business/assets/js/business.mind42d.js?ver=6.0.8"></script>
+    @*<script type="text/javascript" src="../../static.zdassets.com/ekr/snippete594.js?key=af3078fd-a5ae-40da-bee0-e589b98c8603&amp;ver=6.0.8" id="ze-snippet"></script>*@
+    @*<script type="text/javascript">
+        zE(function () {
+            $zopim(function () {
+                var isChatEnabled = sessionStorage.getItem("qodeChatEnabled"),
+                    appearingTime = 15000;
+
+                if (isChatEnabled !== "no" && window.innerWidth > 1024) {
+                    setTimeout(function () {
+                        $zopim.livechat.window.show();
+
+                        $zopim.livechat.window.onHide(function () {
+                            sessionStorage.setItem("qodeChatEnabled", "no");
+                        });
+                    }, appearingTime);
+                }
+            });
+        });
+    </script>*@
+    <script type="text/javascript" src="~/Themes/wp-content/plugins/js_composer/assets/js/dist/js_composer_front.minf7be.js?ver=6.10.0" id="wpb_composer_front_js-js"></script>
+    <script id="rs-initialisation-scripts">
+        var tpj = jQuery;
+
+        var revapi2;
+
+        if (window.RS_MODULES === undefined) window.RS_MODULES = {};
+        if (RS_MODULES.modules === undefined) RS_MODULES.modules = {};
+        RS_MODULES.modules["revslider21"] = {
+            once: RS_MODULES.modules["revslider21"] !== undefined ? RS_MODULES.modules["revslider21"].once : undefined, init: function () {
+                window.revapi2 = window.revapi2 === undefined || window.revapi2 === null || window.revapi2.length === 0 ? document.getElementById("rev_slider_2_1") : window.revapi2;
+                if (window.revapi2 === null || window.revapi2 === undefined || window.revapi2.length == 0) { window.revapi2initTry = window.revapi2initTry === undefined ? 0 : window.revapi2initTry + 1; if (window.revapi2initTry < 20) requestAnimationFrame(function () { RS_MODULES.modules["revslider21"].init() }); return; }
+                window.revapi2 = jQuery(window.revapi2);
+                if (window.revapi2.revolution == undefined) { revslider_showDoubleJqueryError("rev_slider_2_1"); return; }
+                revapi2.revolutionInit({
+                    revapi: "revapi2",
+                    sliderLayout: "fullwidth",
+                    duration: 4000,
+                    visibilityLevels: "1920,1720,1025,480",
+                    gridwidth: "1300,1100,600,300",
+                    gridheight: "700,465,500,400",
+                    lazyType: "smart",
+                    perspectiveType: "local",
+                    responsiveLevels: "1920,1720,1025,480",
+                    progressBar: { disableProgressBar: true },
+                    navigation: {
+                        keyboardNavigation: true,
+                        mouseScrollNavigation: false,
+                        onHoverStop: false,
+                        arrows: {
+                            enable: true,
+                            tmp: "<span class=\"curly-nav-arrow\"></span>",
+                            style: "curly-navigation",
+                            hide_onmobile: true,
+                            hide_under: 1025,
+                            left: {
+
+                            },
+                            right: {
+
+                            }
+                        },
+                        bullets: {
+                            enable: true,
+                            tmp: "",
+                            style: "curly-navigation",
+                            hide_over: 1024,
+                            space: 14
+                        }
+                    },
+                    parallax: {
+                        levels: [5, 10, 15, 20, 25, 30, 35, 40, 45, 46, 47, 48, 49, 50, 51, 55],
+                        type: "mouse"
+                    },
+                    fanim: {
+                        in: { "o": 0 },
+                        out: { "a": false },
+                        speed: 300
+                    },
+                    viewPort: {
+                        global: true,
+                        globalDist: "-200px",
+                        enable: true,
+                        visible_area: "1%"
+                    },
+                    fallbacks: {
+                        allowHTML5AutoPlayOnAndroid: true
+                    },
+                });
+
+            }
+        } // End of RevInitScript
+
+        if (window.RS_MODULES.checkMinimal !== undefined) { window.RS_MODULES.checkMinimal(); };
+    </script>
+</body>
+
+</html>

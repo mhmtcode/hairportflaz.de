@@ -1,0 +1,56 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Models\" />
+    <Folder Include="Views\Home\Components\Packet\" />
+    <Folder Include="Views\Shared\Components\MobilHeader\" />
+    <Folder Include="Views\Shared\Components\Footer\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <UpToDateCheckInput Remove="Views\Shared\Components\DesktopHeader\Default.cshtml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <_ContentIncludedByDefault Remove="Views\Pakete\Index.cshtml" />
+    <_ContentIncludedByDefault Remove="Views\Home\Components\Map\Default.cshtml" />
+    <_ContentIncludedByDefault Remove="Views\Home\Components\Teams\Default.cshtml" />
+    <_ContentIncludedByDefault Remove="Views\Home\Components\Services\Default.cshtml" />
+    <_ContentIncludedByDefault Remove="Views\Home\Components\Slider\Default.cshtml" />
+    <_ContentIncludedByDefault Remove="Views\Shared\Components\DesktopHeader\Default.cshtml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <UpToDateCheckInput Remove="Views\Home\Components\Slider\Default.cshtml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <UpToDateCheckInput Remove="Views\Home\Components\Services\Default.cshtml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <UpToDateCheckInput Remove="Views\Home\Components\Teams\Default.cshtml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <UpToDateCheckInput Remove="Views\Home\Components\Map\Default.cshtml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Update="Views\Photogallery\Components\PhotoCategory\Default.cshtml">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <UpToDateCheckInput Remove="Views\Pakete\Index.cshtml" />
+  </ItemGroup>
+
+</Project>

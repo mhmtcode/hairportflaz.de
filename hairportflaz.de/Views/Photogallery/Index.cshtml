@@ -1,0 +1,85 @@
+﻿@{
+    ViewData["Title"] = "Hair Port Flanz Photo Gallery";
+}
+
+<div class="mkdf-content">
+    <div class="mkdf-content-inner">
+        <div class="mkdf-title-holder mkdf-standard-with-breadcrumbs-type mkdf-title-va-header-bottom" style="height: 200px" data-height="200">
+            <div class="mkdf-title-wrapper" style="height: 200px">
+                <div class="mkdf-title-inner">
+                    <div class="mkdf-grid">
+                        <div class="mkdf-title-info">
+                            <h2 class="mkdf-page-title entry-title">
+                                Photo Gallery
+                            </h2>
+                        </div>
+                        <div class="mkdf-breadcrumbs-info">
+                            <div itemprop="breadcrumb" class="mkdf-breadcrumbs "><a itemprop="url" href="/">Home</a><span class="mkdf-delimiter">&nbsp; / &nbsp;</span><span class="mkdf-current">Photo Gallery</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mkdf-full-width">
+            <div class="mkdf-full-width-inner">
+                <div class="mkdf-grid-row">
+                    <div class="mkdf-page-content-holder mkdf-grid-col-12">
+                        <section class="wpb-content-wrapper">
+                            <div class="mkdf-row-grid-section-wrapper ">
+                                <div class="mkdf-row-grid-section">
+                                    <div class="vc_row wpb_row vc_row-fluid">
+                                        <div class="wpb_column vc_column_container vc_col-sm-12">
+                                            <div class="vc_column-inner">
+                                                <div class="wpb_wrapper">
+                                                    <div class="mkdf-portfolio-list-holder mkdf-pl-masonry mkdf-normal-space mkdf-pl-three-columns mkdf-pl-gallery-overlay    mkdf-pl-pag-load-more mkdf-pl-has-filter    " data-number-of-columns="3" data-space-between-items="normal" data-number-of-items="12" data-enable-fixed-proportions="no" data-enable-image-shadow="no" data-orderby="date" data-order="ASC" data-enable-title="yes" data-title-tag="h3" data-enable-category="yes" data-enable-excerpt="no" data-excerpt-length="20" data-pagination-type="load-more" data-load-more-top-margin="68px" data-filter="yes" data-filter-order-by="name" data-enable-article-animation="no" data-portfolio-slider-on="no" data-enable-loop="yes" data-enable-autoplay="yes" data-slider-speed="5000" data-slider-speed-animation="600" data-enable-navigation="yes" data-enable-pagination="yes" data-type="masonry" data-item-style="gallery-overlay" data-max-num-pages="2" data-next-page="2">
+
+                                                        @await Component.InvokeAsync("PhotoCategory")
+                                                        <div class="mkdf-pl-inner mkdf-outer-space clearfix">
+                                                            <div class="mkdf-pl-grid-sizer"></div>
+                                                            <div class="mkdf-pl-grid-gutter"></div>
+                                                            @for (int i = 0; i < 100; i++)
+                                                            {
+                                                                <article class="mkdf-pl-item mkdf-item-space  post-699 portfolio-item type-portfolio-item status-publish has-post-thumbnail hentry portfolio-category-haistyle">
+                                                                    <div class="mkdf-pl-item-inner">
+                                                                        <div class="mkdf-pli-image">
+                                                                            <img width="1100" height="1100" src="~/Themes/wp-content/uploads/2018/04/h1-img-2.jpg" class="attachment-full size-full wp-post-image" alt="f" srcset="~/Themes/wp-content/uploads/2018/04/h1-img-2.jpg 1100w" sizes="(max-width: 1100px) 100vw, 1100px" />
+                                                                        </div>
+                                                                    </div>
+                                                                </article>
+
+                                                                <article class="mkdf-pl-item mkdf-item-space  post-679 portfolio-item type-portfolio-item status-publish has-post-thumbnail hentry portfolio-category-coloring">
+                                                                    <div class="mkdf-pl-item-inner">
+                                                                        <div class="mkdf-pli-image">
+                                                                            <img width="1100" height="1100" src="~/Themes/wp-content/uploads/2018/04/port-img-2.jpg" class="attachment-full size-full wp-post-image" alt="y" loading="lazy" srcset="https://curly.qodeinteractive.com/wp-content/uploads/2018/04/port-img-2.jpg 1100w" sizes="(max-width: 1100px) 100vw, 1100px" />
+                                                                        </div>
+
+                                                                    </div>
+                                                                </article>
+
+                                                                <article class="mkdf-pl-item mkdf-item-space  post-679 portfolio-item type-portfolio-item status-publish has-post-thumbnail portfolio-category-hair-products">
+                                                                    <div class="mkdf-pl-item-inner">
+                                                                        <div class="mkdf-pli-image">
+                                                                            <img width="1100" height="1100" src="~/Themes/images/Teams/h33834-hairport-flanz-0027.jpg" class="attachment-full size-full wp-post-image" alt="y" loading="lazy" srcset="~/Themes/images/Teams/h33834-hairport-flanz-0027.jpg 1100w" sizes="(max-width: 1100px) 100vw, 1100px" />
+                                                                        </div>
+
+                                                                    </div>
+                                                                </article>
+
+                                                            }
+
+                                                        </div>
+
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
